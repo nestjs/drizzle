@@ -83,6 +83,7 @@
   "lint-staged": {
     "**/*.{ts,json}": []
   },
+  "homepage": "https://docs.nestjs.com/data/drizzle",
   "repository": {
     "type": "git",
     "url": "https://github.com/nestjs/drizzle"
