@@ -61,7 +61,7 @@
     "drizzle-orm": "0.45.4",
     "husky": "9.1.7",
     "lint-staged": "17.6.3",
-    "mysql2": "3.26.0",
+    "mysql2": "3.26.1",
     "oxlint": "1.96.0",
     "pg": "8.23.1",
     "postgres": "4.2.0",
