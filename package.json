@@ -64,7 +64,7 @@
     "mysql2": "3.27.0",
     "oxlint": "1.99.0",
     "pg": "8.23.1",
-    "postgres": "4.3.0",
+    "postgres": "4.4.0",
     "prettier": "3.10.3",
     "reflect-metadata": "0.2.2",
     "release-it": "21.3.0",
